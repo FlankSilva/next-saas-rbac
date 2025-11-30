@@ -6,16 +6,10 @@
     "dev": "turbo run dev",
     "lint": "turbo run lint",
     "lint:root": "eslint .",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "check-types": "turbo run check-types"
   },
   "devDependencies": {
-    "prettier": "^3.6.2",
-    "turbo": "^2.6.1",
-    "typescript": "5.9.2",
-    "eslint": "^9.39.1",
-    "@saas/eslint-config": "workspace:*",
-    "@saas/typescript-config": "workspace:*"
+    "turbo": "^2.6.1"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {
