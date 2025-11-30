@@ -1,5 +1,4 @@
 import js from "@eslint/js";
-import { globalIgnores } from "eslint/config";
 import eslintConfigPrettier from "eslint-config-prettier";
 import tseslint from "typescript-eslint";
 import pluginReactHooks from "eslint-plugin-react-hooks";
@@ -18,13 +17,10 @@ export const nextJsConfig = [
   js.configs.recommended,
   eslintConfigPrettier,
   ...tseslint.configs.recommended,
-  globalIgnores([
+  {
     // Default ignores of eslint-config-next:
-    ".next/**",
-    "out/**",
-    "build/**",
-    "next-env.d.ts",
-  ]),
+    ignores: [".next/**", "out/**", "build/**", "next-env.d.ts"],
+  },
   {
     ...pluginReact.configs.flat.recommended,
     languageOptions: {
@@ -55,3 +51,6 @@ export const nextJsConfig = [
     },
   },
 ];
+
+// Export as default for the package.json export
+export default nextJsConfig;
