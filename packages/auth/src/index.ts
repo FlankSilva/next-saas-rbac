@@ -16,7 +16,7 @@ const appAbilitiesSchema = z.union([
   inviteSubject,
   billingSubject,
 
-  z.tuple([z.literal('man'), z.literal('all')]),
+  z.tuple([z.literal('manage'), z.literal('all')]),
 ])
 
 type AppAbilities = z.infer<typeof appAbilitiesSchema>
